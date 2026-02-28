@@ -9,9 +9,9 @@ export default function HeroSection() {
       
       {/* Hero Image */}
       <img
-        src="/images/hero.png"
+        src="/images/new-hero-image.png"
         alt="hero background"
-        className="absolute inset-0 h-full w-full object-cover"
+        className="absolute inset-0 h-full w-full object-contain"
       />
 
       {/* Overlay content - Positioned right on desktop, centered on mobile */}
